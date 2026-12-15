@@ -184,7 +184,7 @@ body{
     border-radius:50%;
     background-color:#fad65fd7;
     position:absolute;
-    left:585px; 
+    left:47%; 
     top: 57px;
 }
 .parent-section-one {
@@ -285,7 +285,7 @@ body{
     border-radius:50%;
     background-color:#d4af37;
     position:absolute;
-    left:714px; 
+    left:47%; 
     top:57;
 }
 .i-sec-two{
@@ -372,7 +372,7 @@ body{
     border-radius:50%;
     background-color:#d4af37;
     position:absolute;
-    left:722px; 
+    left:47%; 
     top:57px;
 }
 .i-sec-offer{
@@ -597,7 +597,7 @@ body{
     background-color:#d4af37;
     position:absolute;
     top:59px;
-    left:800px; 
+    left:47%; 
 }
 .card-five h4{
     color:#d4af37 ;
